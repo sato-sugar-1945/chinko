@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html Lang="ja" class="fade-in">
+    <style>
+header {
+    position: center;
+    position: sticky;
+    top: 0;
+    width: 100vw;
+    height: 50px;
+    background-color: #fa0606;
+}
+div {
+    position: sticky;
+    width: 100vw;
+    top: 50px;
+}
+div .item {
+    border-left: 1px solid black;
+    padding: 5px 10px 5px 10px;
+    margin: 5px;
+    flex: 1;
+}
+div .container {
+    display:flex;
+    justify-content: space-between;
+}
+p {
+    margin: 0px 50px;
+}
+ul {
+    list-style-type: none;
+    padding: 0px;
+}
+li:hover {
+    color: #0408fa;
+
+}
+.base-image{
+    height: 100vh;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-top: 20px;
+}
+footer {
+    padding:10px 0px 10px 0px;
+    background-color: #000000;
+    color: white;
+    margin-bottom: 0px;
+    position:static;
+
+    width: 100%;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.fade-in {
+    animation: fadeIn 0s ease-in-out;
+}
+
+@keyframes backgroundFadeIn {
+    from {
+        background-position: RelativeX(0%);
+    }
+    to {
+        background-position: RelativeX(100%);
+    }
+}
+        </style>
+    <head>
+        <meta charset = "UTF-8">
+        <title>Aethel</title>
+        <meta name = "description" content = "Aethelは日本のバンドです。主に東海地方で活動しております。">
+        <meta name = "keywords" content = "Aethel,バンド,日本,東海,エーテル">
+        <link rel = "stylesheet" href = "Aethel-Website.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <header>
+            <img src="横ロゴ.jpg" alt="Aethelの横ロゴ"style="height:100%;">
+            <img src="ロゴ.jpg" alt="Aethelのロゴ" style="height:100%;">
+        </header>
+        <div>
+            <ul class="container">
+                <li class="item">TOP</li>
+                <li class="item">NEWS</li>
+                <li class="item">MOVIE</li>
+                <li class="item">LIVE</li>
+                <li class="item">MEMBERs</li>
+                <li class="item">GOODS</li>
+                <li class="item">CONTACT</li>
+            </ul>
+        </div>
+        <main>
+            <img src="ベース画像.jpg" alt="ホーム画面用ベース画像2" class="base-image">
+        </main>
+        <footer>
+            <p>@2026 Aethel. All rights reserved.</p>
+            <p>Some images are provided by Pexels from pixabay.</p>
+        </footer>
+            
+    </body>
+</html>
